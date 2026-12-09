@@ -1,0 +1,101 @@
+sale_id,sale_date,store_id,store_location,product_category,product_name,quantity,price,total_amount,payment_method,customer_type
+1,2025/01/01,S101,Chennai,Electronics,Headphones,2,1500,3000,UPI,Regular
+2,2025/01/02,S102,Bangalore,Electronics,Smartphone,1,25000,25000,Card,New
+3,2025/01/03,S103,Hyderabad,Clothing,Tshirt,3,800,2400,COD,Regular
+4,2025/01/04,S104,Mumbai,Clothing,Jeans,2,1800,3600,UPI,New
+5,2025/01/05,S105,Delhi,Home,Blender,1,2200,2200,Card,Regular
+6,2025/01/06,S101,Chennai,Electronics,Laptop,1,65000,65000,UPI,Regular
+7,2025/01/07,S102,Pune,Home,Vacuum Cleaner,1,7000,7000,COD,New
+8,2025/01/08,S103,Delhi,Clothing,Jacket,1,3500,3500,Card,Regular
+9,2025/01/09,S104,Chennai,Electronics,Smartwatch,2,5000,10000,UPI,Regular
+10,2025/01/10,S105,Bangalore,Clothing,Shoes,1,4000,4000,Card,New
+11,2025/01/11,S101,Mumbai,Home,Microwave,1,9000,9000,COD,Regular
+12,2025/01/12,S102,Hyderabad,Electronics,Tablet,1,20000,20000,UPI,Regular
+13,2025/01/13,S103,Chennai,Clothing,Shirt,2,1200,2400,Card,New
+14,2025/01/14,S104,Pune,Home,Iron Box,1,1800,1800,UPI,Regular
+15,2025/01/15,S105,Delhi,Electronics,Speaker,2,3500,7000,COD,Regular
+16,2025/01/16,S101,Hyderabad,Clothing,Saree,1,5000,5000,Card,New
+17,2025/01/17,S102,Chennai,Home,Toaster,1,1500,1500,UPI,Regular
+18,2025/01/18,S103,Mumbai,Electronics,Camera,1,45000,45000,Card,Regular
+19,2025/01/19,S104,Bangalore,Clothing,Hoodie,2,2200,4400,UPI,New
+20,2025/01/20,S105,Delhi,Home,Air Fryer,1,8000,8000,COD,Regular
+21,2025/01/21,S101,Chennai,Electronics,Headphones,1,1500,1500,UPI,Regular
+22,2025/01/22,S102,Bangalore,Clothing,Tshirt,2,800,1600,COD,New
+23,2025/01/23,S103,Hyderabad,Electronics,Smartwatch,1,5000,5000,Card,Regular
+24,2025/01/24,S104,Mumbai,Home,Blender,1,2200,2200,UPI,Regular
+25,2025/01/25,S105,Delhi,Clothing,Jeans,1,1800,1800,Card,New
+26,2025/01/26,S101,Chennai,Electronics,Laptop,1,65000,65000,UPI,Regular
+27,2025/01/27,S102,Pune,Home,Vacuum Cleaner,1,7000,7000,COD,Regular
+28,2025/01/28,S103,Delhi,Clothing,Jacket,1,3500,3500,Card,New
+29,2025/01/29,S104,Chennai,Electronics,Tablet,1,20000,20000,UPI,Regular
+30,2025/01/30,S105,Bangalore,Clothing,Shoes,2,4000,8000,Card,Regular
+31,2025/01/31,S101,Mumbai,Home,Microwave,1,9000,9000,COD,New
+32,2025/02/01,S102,Hyderabad,Electronics,Speaker,1,3500,3500,UPI,Regular
+33,2025/02/02,S103,Chennai,Clothing,Shirt,2,1200,2400,Card,Regular
+34,2025/02/03,S104,Pune,Home,Iron Box,1,1800,1800,UPI,New
+35,2025/02/04,S105,Delhi,Electronics,Camera,1,45000,45000,Card,Regular
+36,2025/02/05,S101,Hyderabad,Clothing,Saree,1,5000,5000,COD,Regular
+37,2025/02/06,S102,Chennai,Home,Toaster,2,1500,3000,UPI,New
+38,2025/02/07,S103,Mumbai,Electronics,Headphones,1,1500,1500,Card,Regular
+39,2025/02/08,S104,Bangalore,Clothing,Hoodie,1,2200,2200,UPI,Regular
+40,2025/02/09,S105,Delhi,Home,Air Fryer,1,8000,8000,COD,New
+41,2025/02/10,S101,Chennai,Electronics,Smartphone,1,25000,25000,UPI,Regular
+42,2025/02/11,S102,Bangalore,Clothing,Tshirt,3,800,2400,COD,Regular
+43,2025/02/12,S103,Hyderabad,Electronics,Smartwatch,2,5000,10000,Card,New
+44,2025/02/13,S104,Mumbai,Home,Blender,1,2200,2200,UPI,Regular
+45,2025/02/14,S105,Delhi,Clothing,Jeans,2,1800,3600,Card,Regular
+46,2025/02/15,S101,Chennai,Electronics,Laptop,1,65000,65000,UPI,New
+47,2025/02/16,S102,Pune,Home,Vacuum Cleaner,1,7000,7000,COD,Regular
+48,2025/02/17,S103,Delhi,Clothing,Jacket,1,3500,3500,Card,Regular
+49,2025/02/18,S104,Chennai,Electronics,Tablet,1,20000,20000,UPI,New
+50,2025/02/19,S105,Bangalore,Clothing,Shoes,2,4000,8000,Card,Regular
+51,2025/02/20,S101,Mumbai,Home,Microwave,1,9000,9000,COD,Regular
+52,2025/02/21,S102,Hyderabad,Electronics,Speaker,1,3500,3500,UPI,New
+53,2025/02/22,S103,Chennai,Clothing,Shirt,2,1200,2400,Card,Regular
+54,2025/02/23,S104,Pune,Home,Iron Box,1,1800,1800,UPI,Regular
+55,2025/02/24,S105,Delhi,Electronics,Camera,1,45000,45000,Card,New
+56,2025/02/25,S101,Hyderabad,Clothing,Saree,1,5000,5000,COD,Regular
+57,2025/02/26,S102,Chennai,Home,Toaster,2,1500,3000,UPI,Regular
+58,2025/02/27,S103,Mumbai,Electronics,Headphones,1,1500,1500,Card,New
+59,2025/02/28,S104,Bangalore,Clothing,Hoodie,1,2200,2200,UPI,Regular
+60,2025/03/01,S105,Delhi,Home,Air Fryer,1,8000,8000,COD,Regular
+61,2025/03/02,S101,Chennai,Electronics,Smartphone,1,25000,25000,UPI,New
+62,2025/03/03,S102,Bangalore,Clothing,Tshirt,3,800,2400,COD,Regular
+63,2025/03/04,S103,Hyderabad,Electronics,Smartwatch,2,5000,10000,Card,Regular
+64,2025/03/05,S104,Mumbai,Home,Blender,1,2200,2200,UPI,New
+65,2025/03/06,S105,Delhi,Clothing,Jeans,2,1800,3600,Card,Regular
+66,2025/03/07,S101,Chennai,Electronics,Laptop,1,65000,65000,UPI,Regular
+67,2025/03/08,S102,Pune,Home,Vacuum Cleaner,1,7000,7000,COD,New
+68,2025/03/09,S103,Delhi,Clothing,Jacket,1,3500,3500,Card,Regular
+69,2025/03/10,S104,Chennai,Electronics,Tablet,1,20000,20000,UPI,Regular
+70,2025/03/11,S105,Bangalore,Clothing,Shoes,2,4000,8000,Card,New
+71,2025/03/12,S101,Mumbai,Home,Microwave,1,9000,9000,COD,Regular
+72,2025/03/13,S102,Hyderabad,Electronics,Speaker,1,3500,3500,UPI,Regular
+73,2025/03/14,S103,Chennai,Clothing,Shirt,2,1200,2400,Card,New
+74,2025/03/15,S104,Pune,Home,Iron Box,1,1800,1800,UPI,Regular
+75,2025/03/16,S105,Delhi,Electronics,Camera,1,45000,45000,Card,Regular
+76,2025/03/17,S101,Hyderabad,Clothing,Saree,1,5000,5000,COD,New
+77,2025/03/18,S102,Chennai,Home,Toaster,2,1500,3000,UPI,Regular
+78,2025/03/19,S103,Mumbai,Electronics,Headphones,1,1500,1500,Card,Regular
+79,2025/03/20,S104,Bangalore,Clothing,Hoodie,1,2200,2200,UPI,New
+80,2025/03/21,S105,Delhi,Home,Air Fryer,1,8000,8000,COD,Regular
+81,2025/03/22,S101,Chennai,Electronics,Smartphone,1,25000,25000,UPI,Regular
+82,2025/03/23,S102,Bangalore,Clothing,Tshirt,3,800,2400,COD,New
+83,2025/03/24,S103,Hyderabad,Electronics,Smartwatch,2,5000,10000,Card,Regular
+84,2025/03/25,S104,Mumbai,Home,Blender,1,2200,2200,UPI,Regular
+85,2025/03/26,S105,Delhi,Clothing,Jeans,2,1800,3600,Card,New
+86,2025/03/27,S101,Chennai,Electronics,Laptop,1,65000,65000,UPI,Regular
+87,2025/03/28,S102,Pune,Home,Vacuum Cleaner,1,7000,7000,COD,Regular
+88,2025/03/29,S103,Delhi,Clothing,Jacket,1,3500,3500,Card,New
+89,2025/03/30,S104,Chennai,Electronics,Tablet,1,20000,20000,UPI,Regular
+90,2025/03/31,S105,Bangalore,Clothing,Shoes,2,4000,8000,Card,Regular
+91,2025/04/01,S101,Mumbai,Home,Microwave,1,9000,9000,COD,New
+92,2025/04/02,S102,Hyderabad,Electronics,Speaker,1,3500,3500,UPI,Regular
+93,2025/04/03,S103,Chennai,Clothing,Shirt,2,1200,2400,Card,Regular
+94,2025/04/04,S104,Pune,Home,Iron Box,1,1800,1800,UPI,New
+95,2025/04/05,S105,Delhi,Electronics,Camera,1,45000,45000,Card,Regular
+96,2025/04/06,S101,Hyderabad,Clothing,Saree,1,5000,5000,COD,Regular
+97,2025/04/07,S102,Chennai,Home,Toaster,2,1500,3000,UPI,New
+98,2025/04/08,S103,Mumbai,Electronics,Headphones,1,1500,1500,Card,Regular
+99,2025/04/09,S104,Bangalore,Clothing,Hoodie,1,2200,2200,UPI,Regular
+100,2025/04/10,S105,Delhi,Home,Air Fryer,1,8000,8000,COD,New
